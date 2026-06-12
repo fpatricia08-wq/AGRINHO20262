@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoAgro: Produzir sem Destruir</title>
+
+    <!-- LINK DO CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 EcoAgro</h1>
+    <p>Produzir sem destruir o meio ambiente</p>
+</header>
+
+<nav>
+    <a href="#solo">Solo</a>
+    <a href="#agua">Água</a>
+    <a href="#bio">Biodiversidade</a>
+    <a href="#simulador">Simulador</a>
+</nav>
+
+<section id="solo">
+    <h2>🌾 Solo</h2>
+    <p>O solo saudável garante produção sustentável.</p>
+</section>
+
+<section id="agua">
+    <h2>💧 Água</h2>
+    <p>Preservar nascentes é essencial para o futuro.</p>
+</section>
+
+<section id="bio">
+    <h2>🦋 Biodiversidade</h2>
+    <p>A natureza mantém o equilíbrio do agro.</p>
+</section>
+
+<section id="simulador">
+    <h2>🎮 Simulador Sustentável</h2>
+
+    <label>Solo</label>
+    <select id="solo">
+        <option value="20">Plantio Direto (+20)</option>
+        <option value="-20">Queimada (-20)</option>
+    </select>
+
+    <label>Água</label>
+    <select id="agua">
+        <option value="20">Proteção (+20)</option>
+        <option value="-15">Desperdício (-15)</option>
+    </select>
+
+    <button onclick="calcular()">Ver Resultado</button>
+
+    <div id="resultado"></div>
+</section>
+
+<footer>
+    <p>Projeto Agrinho - EcoAgro</p>
+</footer>
+
+<!-- LINK DO JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
